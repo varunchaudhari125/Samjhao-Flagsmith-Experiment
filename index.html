@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samjhao: learn CS concepts in 3 minutes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Samjhao</h1>
+    <p class="sub">3 quick CS concepts. Read, then answer one question each.</p>
+  </header>
+
+  <section id="screen-start" class="card">
+    <p>Takes about 3 minutes. Anonymous: no sign-up, no personal data. This page is part of a small experiment on how students learn.</p>
+    <button id="btn-start" class="primary" disabled>Loading…</button>
+    <p id="load-note" class="note"></p>
+  </section>
+
+  <section id="screen-concept" class="card hidden">
+    <p class="progress" id="progress"></p>
+    <h2 id="c-title"></h2>
+    <p id="c-text" class="explain"></p>
+    <button id="btn-quiz" class="primary">I've read it, ask me</button>
+  </section>
+
+  <section id="screen-quiz" class="card hidden">
+    <p class="progress" id="q-progress"></p>
+    <h2 id="q-text"></h2>
+    <div id="options"></div>
+    <p id="feedback" class="feedback"></p>
+    <button id="btn-next" class="primary hidden">Next</button>
+  </section>
+
+  <section id="screen-done" class="card hidden">
+    <h2>Done! Score: <span id="score"></span> / 3</h2>
+    <p>Thanks for helping. Please share this link with a friend: more people make the experiment more reliable.</p>
+    <p class="note">About the experiment: each visitor randomly saw one explanation style for all three concepts. The questions and options were identical.</p>
+  </section>
+</main>
+<script src="vendor/flagsmith.js"></script>
+<script src="config.js"></script>
+<script src="concepts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+:root{--bg:#0f1b2d;--card:#172640;--ink:#f3efe6;--mute:#aab6c8;--acc:#f0883e;--ok:#4cc38a;--bad:#ef6b6b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,Segoe UI,Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;padding:24px 16px 48px}
+h1{margin:8px 0 0;font-size:2rem}
+.sub,.note,.progress{color:var(--mute)}
+.note{font-size:.9rem}
+.card{background:var(--card);border-radius:16px;padding:22px;margin-top:20px}
+.explain{font-size:1.05rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:10px;padding:12px 18px}
+.primary{background:var(--acc);color:#1b1206;font-weight:700;width:100%;margin-top:12px}
+.primary:disabled{opacity:.5;cursor:not-allowed}
+.opt{display:block;width:100%;text-align:left;background:#22365a;color:var(--ink);margin-top:10px}
+.opt:hover:not(:disabled){background:#2c4573}
+.opt.right{background:var(--ok);color:#06210f}
+.opt.wrong{background:var(--bad);color:#2a0707}
+.hidden{display:none}
+.feedback{min-height:1.5em;font-weight:600}
